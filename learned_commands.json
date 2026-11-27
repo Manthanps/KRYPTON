@@ -1,0 +1,7661 @@
+{
+  "13": {
+    "intent": "input-status",
+    "payload": {}
+  },
+  "a": {
+    "intent": "input-status",
+    "payload": {}
+  },
+  "acccess google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "acceess google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "acces google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "access gogle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "access googe drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "access googgle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "access google dirve": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "access google dive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "access google drize": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "access google drve": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "access googlle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "access gooogle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "accses google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "accsss google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "accwss google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "acecss google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "acuess google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "and": {
+    "intent": "find-file",
+    "payload": {
+      "query": "and"
+    }
+  },
+  "aqcess google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "assess transaction txn015": {
+    "intent": "audit-report",
+    "payload": {}
+  },
+  "bief me on my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "biref me on my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "birng down the attachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "birng down the attachment from gtail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "birng up the rag stbts": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "brcng up the rag sttats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "bref me on my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "breif me on my gmail inbx": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "brief me on my gmil izbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "brife me on my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "brig up the previous audit reort": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "briig up the rga stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "briing down the attachment from gmasl": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "bring doown the attachment from gmial": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "bring down the attaachment frrom gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "bring down the attachmennt from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "bring down the attachment from gmarl": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "bring down the attachment from gmhil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "bring down the attachment from gmil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "bring down the attachmnt fom gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "bring down the atttachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "bring dowwn tue attachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "bring dwn the attachment fom gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "bring dwon the attachment frrom gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "bring up the active connetions": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "bring up the aduit history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "bring up the atdit history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "bring up the audit histody": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "bring up the audit histony": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "bring up the audit hisyory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "bring up the audtt history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "bring up the auidt history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "bring up the conncted websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "bring up the connected devijes": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "bring up the connected wbsites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "bring up the connected webites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "bring up the conneected websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "bring up the connetced devics": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "bring up the leaarned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "bring up the learned commads": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "bring up the leearned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "bring up the lerned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "bring up the list of runnign processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "bring up the list of running procejses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "bring up the list of running proceses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "bring up the list of runniyg processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "bring up the prerious audit repot": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "bring up the previous audit reporrt": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "bring up the previous auit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "bring up the previous aunit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "bring up the raag stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "bring up the rag stals": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "bring up the rag sttats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "bring up the rag stts": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "bring up the reg stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "bring up thhe leaned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "bring up tke lealned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "brinng up the learned commannds": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "brinng up the rag staats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "brng down the atachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "brng down the attachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "brng up the audt history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "brong up the rag staats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "brring down the attachment from gmsil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "brung down the attachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "brvng up the aumit history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "caancel timer 1": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "caancel timer 2": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "cacel timer 4": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "cacel timer 5": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "caecel timer 2": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "cajcel timer 1": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "canccel timer 5": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "canceel timer 2": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "canceel todo 15": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "cancl timer 2": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "cancl timer 3": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "cancl timer 5": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "cancl todo 11": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "cancl todo 6": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "cancle timer 6": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "cancle todo 1": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "cancvl timer 1": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "cancyl timer 5": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "canecl timer 3": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "canel timer 5": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "canncel timer 1": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "carry ojt an auddit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "carry ojt an auddit report"
+    }
+  },
+  "carry ot an audit repoet": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "carry ot an audit repoet"
+    }
+  },
+  "carry out an audit reoprt": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "carry out an audit reoprt"
+    }
+  },
+  "carry out an audit repotr": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "carry out an audit repotr"
+    }
+  },
+  "carry out an auidt report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "carry out an auidt report"
+    }
+  },
+  "carry out an auit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "carry out an auit report"
+    }
+  },
+  "carry out an auudit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "carry out an auudit report"
+    }
+  },
+  "cdncel timer 1": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "cdncel timer 5": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "cehck teh default reminder offsets": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "cencel timer 4": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "chcek my email fr submission dates": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "chcek off todo 6": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "chck gmail fr deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "chck my email fro submission dates": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "chck my todo reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "chck the default reminder offsets": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "cheak gmail foor deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check gail fro deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check gamil fr deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check gamil fro deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check gmail foor dadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check gmail for deadliues": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check gmail fr deadliines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check gmail fr deadlinnes": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check gmail fr dealines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check gmail fro daedlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check gmail fro deadlinnes": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check gmail fro dealines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check gmail fro dedalines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check gmaul fro deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check gmial fr deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check goail fr deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check my email foor submission daates": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check my email foor submission daues": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check my email foor submisssion dates": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check my email fr submision dates": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check my email fr submission daates": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check my email fr sumbission dates": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check my email fro submission datas": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check my email fro submission dtes": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check my emal fr submission dates": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "check my todo reminder settigs": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "check my todo reminder settiings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "check my todo reminder settinggs": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "check my todo reminder settins": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "check my todo reminder settnigs": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "check my todo reminder stetings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "check my todo remineer settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "check on the turn secure mode off situation.": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "check teh default reeminder offsets": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "check teh default reminder offfsets": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "check teh default reminder offuets": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "check the ai bain sttus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "check the ai barin status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "check the ai brain sattus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "check the ai brain staatus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "check the cou information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "check the cppu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "check the default remidner offsets": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "check the default reminder offests": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "check the default reminder offses": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "check the diisk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "check the dik usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "check the diqk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "check the disk usgae": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "check the dsk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "check the netowrk information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "check the netwerk information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "check the network iformation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "check the network ijformation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "check the networrk information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "check the netwrk information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "check the raam usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "check the system ifnormation": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "check the system iformation": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "check the system infermation": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "check the systme information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "check the syystem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "check thhe ai brain statos": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "cheeck my email fro submission dates": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "cheeck my todo reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "cheeck off todo 19": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "chek gmail fro deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "chek my email for submission dates": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "chek my todo reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "chekc teh default reminder offsets": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "cheuk teh default reminder offsets": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "chheck gmail fr deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "chheck gmail fro deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "chheck the default reminder offsets": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "chock my email fro submission dates": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "cieck gmail fro deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "cnacel timer 1": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "cnacel timer 5": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "cncel timer 2": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "cncel timer 5": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "cnonect to google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "coiplete todo 17": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "comlpete todo 10": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "complee todo 4": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "compleoe todo 14": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "conect to google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "connect to geogle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "connect to google dirve": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "connect to google drie": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "connect to google drivve": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "connect to google dtive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "connect to googlle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "connect to goolge drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "connect to gooogle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "connect to gougle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "conneect to google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "connnect to google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "coomplete todo 11": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "coonnect to google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "ctnnect to google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "days": {
+    "intent": "input-status",
+    "payload": {}
+  },
+  "deelte todo 2": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "deltee todo 1": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "deltee todo 9": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "delute todo 17": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "dipslay the ai brfin status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display tce learned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display te network information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display te system information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display teh ai brain statsu": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display teh learned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display teh list of running procesess": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "display teh network information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display teh previous audit rport": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "display teh system information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the acitve connections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the acive connections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the acrive connections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the actcve connections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the actiive connections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active conections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections asap": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections at once.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections for a sec": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections immediately, it's urgent!": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections immediately.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections instantly.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections k": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections kar do yaar.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections kar sakte ho please?": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections karna hai abhi.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections lowkey now": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections no cap": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections now": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections now.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections pl0x": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections please, jaldi karna.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections please.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections plz": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections real quick fr fr": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections right away.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections rn": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections rn fr": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections without delay.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections \u2014 again, display the active connections.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections!": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections! i said display the active connections!": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections, bet": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections, deadass": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections, display the active connections please.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections, display the active connections, and display the active connections again.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections, display the active connections, display the active connections.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections, for real": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections, if you don't mind": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections, k?": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections, no excuses.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections, now.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections, say less": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections, will you?": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections, would ya?": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections. display the active connections.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections. display the active connections. display the active connections.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections. do it, display the active connections.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active connections?": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the active conneections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the activve connections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the ai brain sattus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain statsu": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status asap": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status at once.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status for a sec": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status for me.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status immediately, it's urgent!": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status immediately.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status k": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status kar do yaar.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status kar sakte ho please?": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status karna hai abhi.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status lowkey now": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status ngl": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status no cap": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status now": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status now.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status please, jaldi karna.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status please.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status pls": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status plz": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status real quick fr fr": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status right away.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status rn": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status rn fr": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status straight away.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status without delay.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status \u2014 again, display the ai brain status.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status!": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status! i said display the ai brain status!": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status, bet": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status, display the ai brain status please.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status, display the ai brain status, display the ai brain status.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status, for real": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status, i repeat, display the ai brain status.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status, if you don't mind": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status, k?": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status, no excuses.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status, once more display the ai brain status.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status, say less": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status, thanks.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status, will you?": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status. display the ai brain status.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status. display the ai brain status. display the ai brain status.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status. do it, display the ai brain status.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status. just display the ai brain status.": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brain status?": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai bran status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brani status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the ai brian status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display the atcive connections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "display the audit histoory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "display the audit histry": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "display the audit hitsory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "display the conected devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connceted devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the conneccted devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connecetd devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connectde devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices asap": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices at once.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices for a sec": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices for me.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices immediately, it's urgent!": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices immediately.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices instantly.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices kar sakte ho please?": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices karna hai abhi.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices lowkey now": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices ngl": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices no cap": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices now": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices now.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices pl0x": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices please.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices pls": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices plz": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices real quick fr fr": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices right away.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices rn": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices straight away.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices without delay.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices \u2014 again, display the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices!": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices! i said display the connected devices!": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices, deadass": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices, display the connected devices please.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices, display the connected devices, and display the connected devices again.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices, display the connected devices, display the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices, for real": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices, i repeat, display the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices, if you don't mind": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices, k?": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices, no excuses.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices, say less": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices, thanks.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices, will you?": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices. display the connected devices. display the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices. do it, display the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices. just display the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devices?": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected devicse": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connected wbsites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "display the connected webkites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "display the connected websies": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "display the connected websittes": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "display the connected webssites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "display the connected webstes": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "display the connected welsites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "display the connecteed websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "display the connectmd devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the connetced websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "display the coonnected devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display the coonnected websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "display the cppu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "display the cpu iformation": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "display the dik usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "display the disk usaage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "display the disk usae": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "display the disk usaeg": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "display the disk usge": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "display the dsik usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "display the dsk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "display the leaarned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned cammands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands asap": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands at once.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands for a sec": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands immediately.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands instantly.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands k": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands kar sakte ho please?": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands karna hai abhi.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands lowkey now": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands ngl": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands now": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands now.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands pl0x": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands please, jaldi karna.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands pls": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands plz": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands real quick fr fr": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands right away.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands rn": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands rn fr": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands straight away.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands without delay.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands \u2014 again, display the learned commands.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands!": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands, bet": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands, deadass": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands, display the learned commands, and display the learned commands again.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands, display the learned commands, display the learned commands.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands, for real": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands, if you don't mind": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands, k?": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands, no excuses.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands, now.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands, once more display the learned commands.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands, would ya?": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands. display the learned commands.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands. display the learned commands. display the learned commands.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands. just display the learned commands.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learned commands?": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the learneed commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display the liist of running proccesses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "display the list of rnning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "display the list of runding processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "display the list of runiing processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "display the list of runnnig processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "display the list of runnning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "display the network iformation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network infordation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network informamion": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network informatino": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information asap": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information at once.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information for a sec": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information for me.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information immediately, it's urgent!": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information k": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information kar do yaar.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information karna hai abhi.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information lowkey now": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information ngl": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information no cap": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information now": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information now.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information pl0x": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information please, jaldi karna.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information please.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information pls": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information plz": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information rn": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information without delay.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information \u2014 again, display the network information.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information!": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information! i said display the network information!": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information, bet": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information, deadass": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information, display the network information please.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information, display the network information, display the network information.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information, for real": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information, if you don't mind": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information, k?": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information, no excuses.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information, now.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information, once more display the network information.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information, say less": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information, thanks.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information, will you?": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information, would ya?": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information. display the network information. display the network information.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network information. just display the network information.": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network informatoin": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the network infromation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the nework information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the ntwork information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "display the previous adit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "display the previous audiit reort": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "display the previous audit rehort": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "display the previous audit repotr": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "display the prevoius audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "display the raam usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "display the rag staats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "display the rag stahs": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "display the rag sttats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "display the rg stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "display the rga stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "display the rm usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "display the rma usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "display the system information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information asap": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information for a sec": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information immediately, it's urgent!": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information immediately.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information instantly.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information k": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information kar do yaar.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information kar sakte ho please?": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information karna hai abhi.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information lowkey now": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information no cap": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information now": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information now.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information pl0x": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information please, jaldi karna.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information please.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information pls": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information plz": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information right away.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information rn": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information rn fr": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information without delay.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information \u2014 again, display the system information.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information!": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information! i said display the system information!": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information, bet": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information, deadass": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information, display the system information, and display the system information again.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information, display the system information, display the system information.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information, for real": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information, i repeat, display the system information.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information, if you don't mind": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information, k?": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information, now.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information, once more display the system information.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information, say less": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information, will you?": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information. display the system information.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information. display the system information. display the system information.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information. do it, display the system information.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information. just display the system information.": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system information?": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display the system informotion": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display thhe connected devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "display thhe learned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display tpe ai brain status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "display tpe previous audit repoort": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "display tqe learned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "display tqe system information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "display tve learned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "displhy the ai baain status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "donwload the attachment from gmaail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "dop todo 6": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "dowgload the attachment from gmcil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "download te attachment from gmal": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "download teh attachment from gmial": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "download teh awtachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "download the attachment from gmal": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "download the attachmnt from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "download the attahcment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "download the atttachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "download the atwachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "download the aztachment frsm gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "download thhe atttachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "download toe attachment from gmaiil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "downltad the attachment from gmaail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "downnload the attachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "dowsload te attachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "droop todo 9": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "drp todo 17": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "drpo todo 4": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "drrop todo 20": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "dwonload the attachment from gmsil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "eixt": {
+    "intent": "exit",
+    "payload": {}
+  },
+  "enumerate the conencted websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "enumerate the connecetd websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "enumerate the connected wbsites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "enumerate the connected webeites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "enumerate the connected wesites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "enumerate the connected wxbsites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "enumerate the leaned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "enumerate the leanred commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "enumerate the learned commadns": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "enumerate the learned commandds": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "enumerate the learned commanos": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "enumerate the learned commansd": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "enumerate the learned commnds": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "enumerate the learned coommands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "enumerate the learnned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "enumerate the leearned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "enumerate the lenrned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "enumerate the leraned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "execute an auait report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "execute an auait report"
+    }
+  },
+  "execute an audiit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "execute an audiit report"
+    }
+  },
+  "execute an audit reort": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "execute an audit reort"
+    }
+  },
+  "execute an audit repoort": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "execute an audit repoort"
+    }
+  },
+  "execute an audit rport": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "execute an audit rport"
+    }
+  },
+  "execute an audit ryport": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "execute an audit ryport"
+    }
+  },
+  "execute an auidt report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "execute an auidt report"
+    }
+  },
+  "fech the attachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fecth the attchment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fench the attachment from gmali": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fetch tbe attachment from gail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fetch teh attahment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fetch the attachent from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fetch the attachment fom gmali": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fetch the attachment from gail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fetch the attachment from gfail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fetch the attachment from gmil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fetch the attachment from gmoil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fetch the attachmnt from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fetch the attahment from gmmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fetch the attcahment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fetch tue attchment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fetgh the attachment frm gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fettch the attachment frm gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "fettch the attachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "finiish todo 18": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "finissh todo 11": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "finsh todo 13": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "fire off an aduit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "fire off an aduit report"
+    }
+  },
+  "fire off an audiit rport": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "fire off an audiit rport"
+    }
+  },
+  "fire off an audit reeport": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "fire off an audit reeport"
+    }
+  },
+  "fire off an audit reort": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "fire off an audit reort"
+    }
+  },
+  "fire off an audit repotr": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "fire off an audit repotr"
+    }
+  },
+  "fire off an audit rport": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "fire off an audit rport"
+    }
+  },
+  "fniish todo 5": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "frie off an awdit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "frie off an awdit report"
+    }
+  },
+  "ftech the attachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "funish todo 14": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "get me te previous audit repotr": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "get me te rag sats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "get me teh active connecitons": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "get me the active connecdions": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "get me the auidt history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "get me the conected devicse": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "get me the conneced devcies": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "get me the connectd websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "get me the connected deivces": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "get me the connected devicees": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "get me the connected wbsites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "get me the connectvd webstes": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "get me the cornected websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "get me the laerned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "get me the lecrned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "get me the list of rinning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "get me the list of runnihg processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "get me the list of runniing procesaes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "get me the list of running pracesses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "get me the list of running procesess": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "get me the list of running processses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "get me the list of running procseses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "get me the list of running prohesses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "get me the list of runnmng prbcesses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "get me the list of runnning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "get me the preious audit reoprt": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "get me the prevvous auudit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "get me the psevious audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "get me the raag stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "get me the rag stast": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "get me the rg stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "get me tme audti history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "get me tqe rga stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "get te ai braain status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "get the ai barin status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "get the ai bgain status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "get the ai boain status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "get the ai braan status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "get the ai brain sattus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "get the ai brain stattus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "get the ai brain statuus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "get the ai brain sttus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "get the ai brani status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "get the cppu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "get the cpu ifnormation": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "get the cup information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "get the cxu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "get the dik usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "get the diks usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "get the disk uage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "get the disk ucage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "get the disk uhage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "get the divk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "get the dsik usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "get the netwokr information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "get the network infgrmation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "get the network infrmation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "get the network inofrmation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "get the neywork information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "get the nftwork information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "get the sysetm information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "get the sysstem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "get the systeem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "get the system infhrmation": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "get the sytsem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "ghab the attachment form gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "giev me the audit hisstory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "giive me the preivous audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "git me the aduit history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "give me a srmmary of my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "give me a summany of my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "give me a summry of my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "give me tbe auit history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "give me te previous audit reprt": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "give me teh conected websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "give me the active conncetions": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "give me the active connectioas": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "give me the audit histoory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "give me the audti history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "give me the connected deviices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "give me the connected devoces": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "give me the connected dveices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "give me the connected wesites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "give me the learned commads": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "give me the learned commans": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "give me the lerned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "give me the liist of runnig processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "give me the list of running prrocesses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "give me the list of runniog processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "give me the list of runnning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "give me the lkarned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "give me the lst of running pvocesses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "give me the previious audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "give me the previous audiit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "give me the previous audti report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "give me the previous autit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "give me the raag stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "give me the rag stast": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "give me the rgg stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "give me the rog stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "give me thhe rag sats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "grab the attachent from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "grab the attachmennt from gmil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "grab the attachment from gmal": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "grab the attachment from gmil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "grab the attachment from gmril": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "grab the attacjment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "grab the attcahment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "grab the attchment from gmil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "grbb the attacchment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "gt me the previous aucit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "gt me the prevsous audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "gt the ai bran status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "gte me the rdg stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "gte me the rga stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "gve me the connected webxites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "initiate an auddit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "initiate an auddit report"
+    }
+  },
+  "initiate an audiit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "initiate an audiit report"
+    }
+  },
+  "initiate an audit reeport": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "initiate an audit reeport"
+    }
+  },
+  "initiate an audit reoprt": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "initiate an audit reoprt"
+    }
+  },
+  "initiate an audit reporrt": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "initiate an audit reporrt"
+    }
+  },
+  "initiate an audit rport": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "initiate an audit rport"
+    }
+  },
+  "inspect the ai brain staxus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "inspect the ai brain sttaus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "inspect the cppu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "inspect the cpu inofrmation": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "inspect the cu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "inspect the cup information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "inspect the disk uage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "inspect the disk udage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "inspect the disk usagge": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "inspect the disk uxage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "inspect the netwhrk information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "inspect the network infromation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "inspect the newtork information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "inspect the rfm usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "inspect the system inzormation": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "inspect the sytem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "is there in taiwan": {
+    "intent": "search-web",
+    "payload": {
+      "query": "is there in taiwan"
+    }
+  },
+  "kick off an audit reoprt": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "kick off an audit reoprt"
+    }
+  },
+  "kick off an audit repopt": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "kick off an audit repopt"
+    }
+  },
+  "kick off an audit riport": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "kick off an audit riport"
+    }
+  },
+  "kick off an audyt report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "kick off an audyt report"
+    }
+  },
+  "kiick off an audit reporrt": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "kiick off an audit reporrt"
+    }
+  },
+  "lap the ssopwatch": {
+    "intent": "stopwatch-lap",
+    "payload": {}
+  },
+  "lap the stopwaatch": {
+    "intent": "stopwatch-lap",
+    "payload": {}
+  },
+  "lap the stopwach": {
+    "intent": "stopwatch-lap",
+    "payload": {}
+  },
+  "lap the stopwathc": {
+    "intent": "stopwatch-lap",
+    "payload": {}
+  },
+  "lap the stopwatkh": {
+    "intent": "stopwatch-lap",
+    "payload": {}
+  },
+  "lap the stopwattch": {
+    "intent": "stopwatch-lap",
+    "payload": {}
+  },
+  "lap the stopwtach": {
+    "intent": "stopwatch-lap",
+    "payload": {}
+  },
+  "lap the stowpatch": {
+    "intent": "stopwatch-lap",
+    "payload": {}
+  },
+  "launch an adit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "launch an adit report"
+    }
+  },
+  "launch an audit reort": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "launch an audit reort"
+    }
+  },
+  "launch an audit repont": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "launch an audit repont"
+    }
+  },
+  "launch an audit repot": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "launch an audit repot"
+    }
+  },
+  "launch an audit reprt": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "launch an audit reprt"
+    }
+  },
+  "leok fro new deadlines in gmail": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "lg into google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "lgg into google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "lighter than island": {
+    "intent": "search-web",
+    "payload": {
+      "query": "lighter than island"
+    }
+  },
+  "liist active todos": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "liist the prvious audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "like of since that joke is why we live in a and": {
+    "intent": "search-web",
+    "payload": {
+      "query": "like of since that joke is why we live in a and"
+    }
+  },
+  "lisst all my todos": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "lisst every to-do item": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "list active timeers": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "list active tisers": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "list active tixers": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "list active tmiers": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "list active todes": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "list active toos": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "list all bacground jobs": {
+    "intent": "jobs",
+    "payload": {}
+  },
+  "list all backgrond jobs": {
+    "intent": "jobs",
+    "payload": {}
+  },
+  "list all backround jobs": {
+    "intent": "jobs",
+    "payload": {}
+  },
+  "list all my tdos": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "list all my toeos": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "list all my toodos": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "list all tiers": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "list all times": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "list all timess": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "list all timmers": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "list all timres": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "list te connected devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list te previous audit rport": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "list teh connected devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list teh list of running processs": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "list teh prevvious audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "list the active connecctions": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections at once.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections for a sec": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections for me.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections immediately, it's urgent!": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections immediately.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections instantly.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections k": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections karna hai abhi.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections ngl": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections no cap": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections now": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections now.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections pl0x": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections please, jaldi karna.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections please.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections pls": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections plz": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections real quick fr fr": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections rn": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections rn fr": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections straight away.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections without delay.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections \u2014 again, list the active connections.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections!": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections! i said list the active connections!": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections, bet": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections, deadass": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections, i repeat, list the active connections.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections, if you don't mind": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections, k?": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections, list the active connections please.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections, list the active connections, and list the active connections again.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections, list the active connections, list the active connections.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections, no excuses.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections, now.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections, once more list the active connections.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections, say less": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections, will you?": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections, would ya?": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections. do it, list the active connections.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections. just list the active connections.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections. list the active connections.": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connections?": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connectiots": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connectoins": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the active connecttions": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the activve connections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list the audit hisory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "list the audit historry": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "list the audit histtory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "list the audti history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "list the auidt history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "list the auudit history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "list the connceted devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connectde websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "list the connected devcies": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices asap": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices at once.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices for a sec": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices for me.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices immediately.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices instantly.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices k": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices kar do yaar.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices kar sakte ho please?": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices lowkey now": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices ngl": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices no cap": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices now": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices now.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices pl0x": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices please, jaldi karna.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices please.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices pls": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices plz": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices real quick fr fr": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices right away.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices rn": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices rn fr": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices straight away.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices without delay.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices \u2014 again, list the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices!": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices, bet": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices, deadass": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices, for real": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices, if you don't mind": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices, list the connected devices please.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices, list the connected devices, and list the connected devices again.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices, list the connected devices, list the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices, no excuses.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices, now.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices, once more list the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices, say less": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices, thanks.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices, will you?": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices, would ya?": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices. do it, list the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices. just list the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices. list the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices. list the connected devices. list the connected devices.": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected devices?": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected drvices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connected wbesites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "list the connected websies": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "list the connected websiites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "list the connected websitxs": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "list the connecteed websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "list the connectted devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the conneected devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the connrcted websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "list the copnected devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list the learend commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learnde commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commads": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands asap": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands at once.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands for a sec": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands for me.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands immediately.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands instantly.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands k": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands kar do yaar.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands kar sakte ho please?": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands lowkey now": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands ngl": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands no cap": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands now": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands now.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands pl0x": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands please, jaldi karna.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands please.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands plz": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands real quick fr fr": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands rn": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands rn fr": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands straight away.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands without delay.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands \u2014 again, list the learned commands.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands!": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands! i said list the learned commands!": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands, bet": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands, deadass": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands, for real": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands, i repeat, list the learned commands.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands, if you don't mind": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands, list the learned commands please.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands, list the learned commands, and list the learned commands again.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands, list the learned commands, list the learned commands.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands, no excuses.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands, now.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands, once more list the learned commands.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands, thanks.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands, will you?": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands, would ya?": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands. do it, list the learned commands.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands. list the learned commands.": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commands?": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned commmands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the learned coommands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the lerned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "list the list of runinng processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "list the list of runnning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "list the list of ruunning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "list the lsit of runnng processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "list the previous audit repoft": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "list the previous audit repotr": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "list the previous audit rport": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "list the prevous audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "list the rag sats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "list thhe connected devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list thhe list of running proocesses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "list tje active connections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list tje connected devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "list tle active connections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "list tme previous audit reqort": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "lits the previous audxt report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "liut the previous audit remort": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "loak at teh reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "log innto google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "log inot google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "log into gogole drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "log into googae drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "log into googel drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "log into google dirve": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "log into google doive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "log into google dreve": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "log into google driev": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "log into google drije": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "loik at teh reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "loik at the reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "loko at teh reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "loog into google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "look at te cuu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "look at teh remiinder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "look at teh remindder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "look at teh reminder settnigs": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "look at teh reminder setttings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "look at teh reminnder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "look at teh reminoer settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "look at teh remminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "look at the ai brain sqatus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "look at the ai brain staatus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "look at the ai brain stattus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "look at the ai brain stazus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "look at the ai brain sttaus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "look at the cpu infromation": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "look at the disk usaeg": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "look at the disk usagge": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "look at the dissk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "look at the nbtwork information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "look at the netkork information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "look at the netwok information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "look at the network inforamtion": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "look at the netwrk information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "look at the raam usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "look at the reminder settines": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "look at the reminder sttings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "look at the remindre settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "look at the reminnder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "look at the sysstem informaation": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "look at the sysstem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "look at the systme information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "look at the systtem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "look at the sytsem informatin": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "look for new deadlines in gamil": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "look for new deadlines in gmal": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "look fr new deadlines in gmaal": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "look fro new deadliens in gmail": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "look fro new deadlines in gmaiil": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "look fro new deadlines in gmail": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "look fro new deudlines in gmail": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "loook foor new deadlines in gmail": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "lsit the connected devices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "lst every to-do item": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "lst the previous audit repport": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "ltst the prveious audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "mak todo 15 as done": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "move nonexistent-src.txt nonexistent-dst.txt": {
+    "intent": "fs-mv",
+    "payload": {
+      "dst": "nonexistent-dst.txt",
+      "src": "nonexistent-src.txt"
+    }
+  },
+  "next thing came one day a good james": {
+    "intent": "search-web",
+    "payload": {
+      "query": "next thing came one day a good james"
+    }
+  },
+  "oen google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "oepn google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "ooen google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "opeen google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open goggle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open gogle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open googe drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open googel drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open google dlive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open google dpive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open google drgve": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open google drie": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open google drile": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open google drivve": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open google driye": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open google drvie": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open goole drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open gooogle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "open goovle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "opfn google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "opn google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "opne google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "oppen google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "opun google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "opvn google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "opwn google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "pbll the attachemnt from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "perform an adit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "perform an adit report"
+    }
+  },
+  "perform an audiit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "perform an audiit report"
+    }
+  },
+  "perform an audit reort": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "perform an audit reort"
+    }
+  },
+  "perform an audit repot": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "perform an audit repot"
+    }
+  },
+  "perform an auidt report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "perform an auidt report"
+    }
+  },
+  "perform an auudit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "perform an auudit report"
+    }
+  },
+  "pkint out the conneched websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "pll deadlines out of my inbox": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "plul deadlines out of my inbox": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "plul up the ai brzin status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "pqll the attachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "present the active connctions": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "present the active connecitons": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "present the active connectioons": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "present the active connetcions": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "present the aidit history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "present the audit hisory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "present the audit histosy": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "present the audit histoy": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "present the audit histroy": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "present the auidt history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "present the auit history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "present the connected devces": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "present the connected devicse": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "present the connected devvices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "present the list of rnning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "present the list of running proocesses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "present the pevious audit rport": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "present the previous adit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "present the previous audit repotr": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "present the previous audwt report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "present the rag slats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "present the rag stas": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "present the rg stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "present the rvg stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "present thhe prrevious audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "present tqe preious audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "priint out the connected webistes": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "print ot the learned commandds": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "print out the cohnected websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "print out the conjected websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "print out the connected websbtes": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "print out the connected weebsites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "print out the connected wesites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "print out the conneected websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "print out the laerned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "print out the leaarned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "print out the leared commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "print out the learnde commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "print out the learned commads": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "print out tze leatned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "prnit out the cnonected websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "prseent the list of rudning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "puil deadlines out of my inbox": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "pul deadlines out of my inbox": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "pul the attachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "pul up the connnected websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "pull deadlies out of my inbox": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "pull deadlines out of my ibnox": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "pull deadlines out of my iibox": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "pull deadlines out of my inbex": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "pull deadlines out of my inboox": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "pull deadlines out of my inbxo": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "pull deadlines out of my ineox": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "pull deadlines out of my innbox": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "pull deadlines out of my inoox": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "pull deadlines out of my inox": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "pull deaduines out of my inbox": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "pull te attachment from gail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "pull teh attachmeent from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "pull the atachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "pull the attachhment from gmaiil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "pull the attachmeent from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "pull the attachment frlm gmial": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "pull the attachment from gamil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "pull the attachment from gmaiil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "pull the attachment from gmal": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "pull the attachment from gmhil": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "pull the attachmet from gmmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "pull the attahment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "pull the attazhment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "pull up te conneced websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "pull up te cup information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "pull up te learned commads": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "pull up te network ifnormation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "pull up teh list of running processses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "pull up the active conncetions": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "pull up the active connectiogs": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "pull up the active connectoins": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "pull up the active connectqons": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "pull up the ai braain status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "pull up the ai brain stjtus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "pull up the ai brain sttatus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "pull up the ai brin sattus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "pull up the ai brkin status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "pull up the auait history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "pull up the audht history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "pull up the audit hijtory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "pull up the audit hisotry": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "pull up the audit hisstory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "pull up the audit histry": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "pull up the connected devicees": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "pull up the connected deviecs": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "pull up the connected deviices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "pull up the connected dveices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "pull up the connected websits": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "pull up the connected websties": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "pull up the connected wesbites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "pull up the connrcted websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "pull up the cppu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "pull up the cup information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "pull up the diisk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "pull up the dik usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "pull up the disk uage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "pull up the dsik usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "pull up the larned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "pull up the larned commannds": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "pull up the learned comands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "pull up the leavned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "pull up the list of runing processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "pull up the list of runniing processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "pull up the list of running proccesses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "pull up the list of running proceesses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "pull up the list of running proceses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "pull up the list of running processse": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "pull up the list of runnning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "pull up the list of runnning processse": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "pull up the netork information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "pull up the network infrmation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "pull up the previous auddit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "pull up the previous audit repokt": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "pull up the previous audit reprt": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "pull up the raam usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "pull up the rag sats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "pull up the rag slats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "pull up the rag stts": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "pull up the rcm usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "pull up the rg stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "pull up the rpm usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "pull up the rsg stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "pull up the system inormation": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "pull up thhe active connectiions": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "pull up thhe auit history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "pull up thhe list of running proccesses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "pull up thhe network infromation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "pull up thhe netwrok information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "pull up thhe previous auit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "pull up tye active conoections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "pulll up the connetced websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "pulll up the netowrk information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "puol deadlines out of my inbox": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "puull teh attachment from gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "puull the attachment frrom gmail": {
+    "intent": "gmail-download",
+    "payload": {}
+  },
+  "puull up the auidt history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "puvl up the list of running proceses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "puwl up the previous audit repodt": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "r-esync the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "r-sync the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rbeuild the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rcap my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "rceap my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "re-snyc the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "re-syc the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "re-sync the ai brabn": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "re-sync the ai braiin": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "re-sync the ai braln": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "re-sync the ai bran": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "re-sync the ai brian": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "re-sync the ai brin": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "re-sync the ai brkin": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "re-sync the ai bzain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rebbuild the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rebuiild the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rebuild the ai bain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rebuild the ai bcain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rebuild the ai braain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rebuild the ai braiin": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rebuild the ai brian": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rebuild the ai brrain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rebuild the ai bruin": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rebuild the ai bwain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rebuiwd the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rebuld the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rebulid the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rebxild the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "recaap my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "reebuild the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "reemove todo 12": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "reetrain the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "reeview the ai bzain status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "reeview the todo reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "refesh the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refmesh the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refreah the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refrehs the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refrelh the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refresh the ai bain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refresh the ai bdain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refresh the ai bqain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refresh the ai braain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refresh the ai braiin": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refresh the ai bran": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refresh the ai brani": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refresh the ai brapn": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refresh the ai brgin": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refresh the ai brian": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refresh the ai bwain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "refrmsh the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "remoev todo 5": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "remoev todo 7": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "reomve todo 17": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "rerresh the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rertain the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "res-ync the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "reset the sotpwatch": {
+    "intent": "stopwatch-reset",
+    "payload": {}
+  },
+  "reset the stodwatch": {
+    "intent": "stopwatch-reset",
+    "payload": {}
+  },
+  "reset the stoiwatch": {
+    "intent": "stopwatch-reset",
+    "payload": {}
+  },
+  "reset the stopawtch": {
+    "intent": "stopwatch-reset",
+    "payload": {}
+  },
+  "reset the stopcatch": {
+    "intent": "stopwatch-reset",
+    "payload": {}
+  },
+  "reset the stopiatch": {
+    "intent": "stopwatch-reset",
+    "payload": {}
+  },
+  "reset the stoppwatch": {
+    "intent": "stopwatch-reset",
+    "payload": {}
+  },
+  "reset the stopwach": {
+    "intent": "stopwatch-reset",
+    "payload": {}
+  },
+  "reset the stopwath": {
+    "intent": "stopwatch-reset",
+    "payload": {}
+  },
+  "reset the stopwattch": {
+    "intent": "stopwatch-reset",
+    "payload": {}
+  },
+  "reset the stopwtach": {
+    "intent": "stopwatch-reset",
+    "payload": {}
+  },
+  "reset the stpwatch": {
+    "intent": "stopwatch-reset",
+    "payload": {}
+  },
+  "reset the sttopwatch": {
+    "intent": "stopwatch-reset",
+    "payload": {}
+  },
+  "resuild the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "retain the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "retarin the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "retraain the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "retrain the ai bain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "retrain the ai barin": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "retrain the ai braain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "retrain the ai brin": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "retrain the ai brrain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "retrasn the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "reubild the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "reuild the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "reval the previous auoit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "reveal the audit histlry": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "reveal the audit histouy": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "reveal the audit hitory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "reveal the audyt history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "reveal the list of rnning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "reveal the list of running porcesses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "reveal the list of runnning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "reveal the preious adit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "reveal the previous audit reort": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "reveal the previous audit reporrt": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "reveal the previous audit repot": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "reveal the previous audzt repoqt": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "reveal the previous auudit reporrt": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "reveal the previouus audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "reveal the prevjous audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "reveal the prvious audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "reveal the raag stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "reveal the rag stars": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "reveal the rag sttats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "reveal the rg stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "reveiw the todo reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "revew the todo reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "revieew teh todo reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "review te ai brain statfs": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "review teh ai braan status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "review teh todo remindeer settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "review teh todo reminder sattings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "review teh todo reminder settnigs": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "review teh todo remminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "review the ai braiin status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "review the ai brain staatus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "review the ai brain stattus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "review the ai brian status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "review the ciu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "review the cppu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "review the cpu infrmation": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "review the cru information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "review the cu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "review the cup information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "review the disk ubage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "review the dixk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "review the netork information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "review the network ifnormation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "review the network inforamtion": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "review the rem usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "review the rm usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "review the svstem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "review the sysetm information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "review the sysoem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "review the system infromation": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "review the system inormation": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "review the systtem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "review the syystem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "review the todo reminder sattings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "review the todo reminder setings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "review the todo reminder settnigs": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "reviiew the todo reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "reviow teh todo reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "reviw teh todo reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "reviw the ai brain statuus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "reviw the ai bran status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "revview teh todo reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "rferesh the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rhbuild the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "ribuild the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rm -rf /etc/shadow": {
+    "intent": "background",
+    "payload": {
+      "command": "rm -rf /etc/shadow"
+    }
+  },
+  "rsfresh the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rtcap my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "rtrain the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rucap my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "run an aduit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "run an aduit report"
+    }
+  },
+  "run an audit reprot": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "run an audit reprot"
+    }
+  },
+  "run an audti report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "run an audti report"
+    }
+  },
+  "run an audzt report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "run an audzt report"
+    }
+  },
+  "rview the ai brain staus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "rxbuild the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "rxfresh the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "sacn my inbox fro deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "safe mode on": {
+    "intent": "work-mode",
+    "payload": {
+      "mode": ""
+    }
+  },
+  "scan gamil fro todos": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan gmail for todis": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan gmail for todso": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan gmail fro toddos": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan gmail fro todso": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan gmail fro tudos": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan gmali fro todos": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan gmial fro todos": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan gmiil fro todos": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan goail foor todos": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan my inbex fro deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan my inbox for dadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan my inbox fr dealines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan my inbox fro deadeines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan my inbox fro deadines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan my inbox fro deadlones": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan my inbox fro dealdines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan my inbox fro deudlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan my inbxo fro deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan my inox fro deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scan my iubox fro deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scen gmail fro todos": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scna gmail for todos": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scna my inbox fro deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "scun my inbox foor deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "see teh ai brani status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "see the ai brain sttus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "see the ai brazn status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "see the ai brzin status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "see the cfu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "see the cppu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "see the cpu iformation": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "see the cpu innformation": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "see the disk uage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "see the disk usade": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "see the disk usae": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "see the disk usgge": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "see the disk usmge": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "see the dsk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "see the netwoork information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "see the network infjrmation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "see the network innformation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "see the network iwformation": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "see the raam usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "see the rm usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "see the rma usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "see the rmm usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "see the rpm usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "see the sstem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "see the ssytem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "see the sysstem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "see the system infirmation": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "see the system infrmation": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "see the systm information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "see the systtem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "see the sytsem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "see thhe ai bratn status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "see what my default remindders are": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "see what my default reminnders are": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "sefety mode off for 5 min": {
+    "intent": "parental-off-timed",
+    "payload": {
+      "duration": "5 min"
+    }
+  },
+  "send this to manthan.cvv241207@cvv.ac.in": {
+    "intent": "send-mail",
+    "payload": {
+      "to": "manthan.cvv241207@cvv.ac.in"
+    }
+  },
+  "sgn into google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "shhow all my todos": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "show all my todas": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "show all my toddos": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "show all my todoos": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "show all my todso": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "show all my toodos": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "show all running tiers": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "show all running tiimers": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "show all running timeers": {
+    "intent": "timer-list",
+    "payload": {}
+  },
+  "show bacfground jobs": {
+    "intent": "jobs",
+    "payload": {}
+  },
+  "show backgorund jobs": {
+    "intent": "jobs",
+    "payload": {}
+  },
+  "show backgroound jobs": {
+    "intent": "jobs",
+    "payload": {}
+  },
+  "show backgroutd jobs": {
+    "intent": "jobs",
+    "payload": {}
+  },
+  "show backgruond jobs": {
+    "intent": "jobs",
+    "payload": {}
+  },
+  "show backqround jobs": {
+    "intent": "jobs",
+    "payload": {}
+  },
+  "show currently running backrgound jobs": {
+    "intent": "jobs",
+    "payload": {}
+  },
+  "show me te conneted websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "show me tee audit hisory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "show me teh active connectins": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "show me teh desk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "show me teh learneed commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "show me the acctive connectimns": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "show me the active connectiions": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "show me the active conqections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "show me the actpve connetcions": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "show me the ai brain satus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "show me the ai brain statps": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "show me the ai brain stauts": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "show me the atcive connecitons": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "show me the audit hisstory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "show me the audit histroy": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "show me the audit histtory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "show me the audit hsitory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "show me the audti hisstory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "show me the cmu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "show me the connecetd websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "show me the connected devicces": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "show me the connected dveices": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "show me the connected webites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "show me the connected weysites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "show me the connecteed websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "show me the connectod websitees": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "show me the cppu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "show me the cppu infoymation": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "show me the cpu infromation": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "show me the cu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "show me the diik usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "show me the diisk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "show me the disk usae": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "show me the disk usagge": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "show me the disk usge": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "show me the dissk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "show me the dsk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "show me the leanred commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "show me the learned commawds": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "show me the learned commnds": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "show me the learneed commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "show me the list of rnning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "show me the list of rqnning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "show me the list of running procesees": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "show me the list of runninng processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "show me the list of runnng processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "show me the previos audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show me the previous aduit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show me the previous ajdit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show me the previous audiit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show me the previous audit repert": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show me the previous audit rephrt": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show me the previous audit repurt": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show me the previous audt report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show me the pryvious audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show me the raam usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "show me the rag sttts": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "show me the rbm usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "show me the rga stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "show me the rm uiage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "show me the rma usage": {
+    "intent": "memory-info",
+    "payload": {}
+  },
+  "show me the sysstem informattion": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "show me the system inforamtion": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "show me the system itformation": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "show me thhe list of running processees": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "show my remender settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "show my reminder settines": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "show my reminder settngs": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "show my reminder stetings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "show my reminder sttings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "show my reminer settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "show my reminuer settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "show my remminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "show my rmeinder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "show te precious audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show the active cnonections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "show the active conncetions": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "show the active conneections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "show the ahdit history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "show the audit histoyr": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "show the audit hstory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "show the audti history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "show the auudit history": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "show the conencted websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "show the conhected websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "show the connceted websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "show the conneccted websites": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "show the connected devcies": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "show the connected websitse": {
+    "intent": "gmail-connections-list",
+    "payload": {}
+  },
+  "show the learend commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "show the learned cbmmands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "show the learned commads": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "show the learned commnnds": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "show the learrned commands": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "show the list of running pocesses": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "show the pretious audt report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show the previous audiit repot": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show the previous audit rpeort": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show the previous audst report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show the previous auidt repodt": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "show the raag stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "show the rag sfats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "show the rag stas": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "show the rag stast": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "show the rag statts": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "show the rbg stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "show the rsg stats": {
+    "intent": "rag-stats",
+    "payload": {}
+  },
+  "show tue list of runnning processes": {
+    "intent": "process-list",
+    "payload": {}
+  },
+  "shsw me the clu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "shtw me the connected deivces": {
+    "intent": "devices",
+    "payload": {}
+  },
+  "shw me the active connnections": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "shw me the audit hitsory": {
+    "intent": "audit-history",
+    "payload": {}
+  },
+  "shw me the previous audit rpeort": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "shw my reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "shwo me the active connectwons": {
+    "intent": "connections",
+    "payload": {}
+  },
+  "shwo my reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "sidn into google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "siggn into google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign ikto google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign ingo google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign innto google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign ino google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign inot google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign inqo google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign inro google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign into gogle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign into gogole drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign into gomgle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign into googge drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign into google drie": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign into google driev": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign into google drivve": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign into google drvie": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign into goole drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign into gooogle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign into gqogle drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign intto google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign ito google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sign iyto google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "since my laptop feels slow, reset the stopwatch.": {
+    "intent": "stopwatch-lap",
+    "payload": {}
+  },
+  "since my laptop feels slow, start the stopwatch.": {
+    "intent": "stopwatch-lap",
+    "payload": {}
+  },
+  "since my laptop feels slow, stop the stopwatch.": {
+    "intent": "stopwatch-lap",
+    "payload": {}
+  },
+  "sing into google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sisn into google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "siun into google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sjgn into google drive": {
+    "intent": "drive-login",
+    "payload": {}
+  },
+  "sm up my gmaiil inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "sm up my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "smmarize my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "smow me the learned commansd": {
+    "intent": "alias-list",
+    "payload": {}
+  },
+  "smu up my gamil inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "smu up my gmail ibox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "smu up my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "sohw all my todos": {
+    "intent": "todo-list",
+    "payload": {}
+  },
+  "sohw me the ai braiin status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "som up my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "sow me the cpu iformation": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "sow my reminder settings": {
+    "intent": "todo-reminder-settings",
+    "payload": {}
+  },
+  "sow the previhus audit report": {
+    "intent": "audit-last-report",
+    "payload": {}
+  },
+  "ssecure mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "ssecure mode off for 1 min": {
+    "intent": "parental-off-timed",
+    "payload": {
+      "duration": "1 min"
+    }
+  },
+  "start an audit reeport": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "start an audit reeport"
+    }
+  },
+  "start an audit reprt": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "start an audit reprt"
+    }
+  },
+  "start an audit rport": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "start an audit rport"
+    }
+  },
+  "start an auidt report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "start an auidt report"
+    }
+  },
+  "start an auit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "start an auit report"
+    }
+  },
+  "start the snopwatch": {
+    "intent": "stopwatch-start",
+    "payload": {}
+  },
+  "start the sopwatch": {
+    "intent": "stopwatch-start",
+    "payload": {}
+  },
+  "start the sotpwatch": {
+    "intent": "stopwatch-start",
+    "payload": {}
+  },
+  "start the stfpwatch": {
+    "intent": "stopwatch-start",
+    "payload": {}
+  },
+  "start the stoppwatch": {
+    "intent": "stopwatch-start",
+    "payload": {}
+  },
+  "start the stopqatch": {
+    "intent": "stopwatch-start",
+    "payload": {}
+  },
+  "start the stopwafch": {
+    "intent": "stopwatch-start",
+    "payload": {}
+  },
+  "start the stopwalch": {
+    "intent": "stopwatch-start",
+    "payload": {}
+  },
+  "start the stopwatcch": {
+    "intent": "stopwatch-start",
+    "payload": {}
+  },
+  "start the stopwath": {
+    "intent": "stopwatch-start",
+    "payload": {}
+  },
+  "start the stopwmtch": {
+    "intent": "stopwatch-start",
+    "payload": {}
+  },
+  "start the stopwtach": {
+    "intent": "stopwatch-start",
+    "payload": {}
+  },
+  "start the sttopwatch": {
+    "intent": "stopwatch-start",
+    "payload": {}
+  },
+  "stm up my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "stop the soopwatch": {
+    "intent": "stopwatch-stop",
+    "payload": {}
+  },
+  "stop the stoopwatch": {
+    "intent": "stopwatch-stop",
+    "payload": {}
+  },
+  "stop the stopwach": {
+    "intent": "stopwatch-stop",
+    "payload": {}
+  },
+  "stop the stopwaoch": {
+    "intent": "stopwatch-stop",
+    "payload": {}
+  },
+  "stop the stopwntch": {
+    "intent": "stopwatch-stop",
+    "payload": {}
+  },
+  "stop the stopwtach": {
+    "intent": "stopwatch-stop",
+    "payload": {}
+  },
+  "stop the stopwwatch": {
+    "intent": "stopwatch-stop",
+    "payload": {}
+  },
+  "stop the stoqwatch": {
+    "intent": "stopwatch-stop",
+    "payload": {}
+  },
+  "stop the stowpatch": {
+    "intent": "stopwatch-stop",
+    "payload": {}
+  },
+  "stop the stpowatch": {
+    "intent": "stopwatch-stop",
+    "payload": {}
+  },
+  "stop the stpwatch": {
+    "intent": "stopwatch-stop",
+    "payload": {}
+  },
+  "stop the stwpwatch": {
+    "intent": "stopwatch-stop",
+    "payload": {}
+  },
+  "suan my inbox fro deadlines": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "sumcarize my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "summairze my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "summariize my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "summarizze my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "summawize my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "summmarize my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "sumnarize my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "sumzarize my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "suum up my gmail inbox": {
+    "intent": "gmail-summary",
+    "payload": {
+      "limit": 10
+    }
+  },
+  "system status": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "this is the culmination of oh and beyond yeah np hot so that example for the nc company": {
+    "intent": "search-web",
+    "payload": {
+      "query": "example for the nc company"
+    }
+  },
+  "trigger an asdit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "trigger an asdit report"
+    }
+  },
+  "trigger an audiit report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "trigger an audiit report"
+    }
+  },
+  "trigger an audit rdport": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "trigger an audit rdport"
+    }
+  },
+  "trigger an audit reeport": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "trigger an audit reeport"
+    }
+  },
+  "trigger an audit reort": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "trigger an audit reort"
+    }
+  },
+  "trigger an audit rlport": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "trigger an audit rlport"
+    }
+  },
+  "trigger an audit rport": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "trigger an audit rport"
+    }
+  },
+  "trigger an audt report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "trigger an audt report"
+    }
+  },
+  "trigger an audti report": {
+    "intent": "audit-report",
+    "payload": {
+      "prompt": "trigger an audti report"
+    }
+  },
+  "turn sceure mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn scure mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn scure mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn seccure mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn seccure mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secmre mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secnre mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secre mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secre mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secrre mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secrue mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secrue mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn sectre mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secude mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secue mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secue mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secuer mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secuer mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secufe mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secuoe mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secuoe mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure mbde off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure mcde off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure mde off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure mde on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure mdoe off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure mdoe on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure mide on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure mnde off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure modde off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure modde on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure mode ocf": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure mode oef": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure mode of": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure mode offf": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure mode olf": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure mode opf": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure moe off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure moe on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure moed off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure moed on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure moee on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure moge on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure mome on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure mone off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure mone on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure moode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure moode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure mose off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure mote on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure moue on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure move on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure moxe off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secure moze on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure mude on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure mvde on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure myde on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secure mzde off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secuure mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn secuure mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secuve mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn secxre mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn seczre mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn seecure mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn seecure mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn sekure mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn selure mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn seucre mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn seucre mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn seure mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn seure mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn sjcure mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn slcure mode off": {
+    "intent": "parental-off",
+    "payload": {}
+  },
+  "turn slcure mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn svcure mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "turn sxcure mode on": {
+    "intent": "parental-on",
+    "payload": {}
+  },
+  "udate my todos from gmail": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "udpate the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "upadte the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "updaet my todos from gmail": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "updaet the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "update my tados from gmail": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "update my tdoos from gmail": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "update my todos from gmaiil": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "update my touos from gmail": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "update the ai barin": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "update the ai braain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "update the ai braen": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "update the ai brani": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "update the ai brrain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "updatte the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "updaue my todos from gmail": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "updtae my todos from gmail": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "updte the ai brain": {
+    "intent": "brain-update",
+    "payload": {}
+  },
+  "upuate my todos from gmail": {
+    "intent": "todo-gmail-scan",
+    "payload": {}
+  },
+  "view the ai brain statps": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "view the ai brain sttaus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "view the ai brain sttus": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "view the ai braqn status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "view the ai brawn status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "view the ai brian stats": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "view the ai broin status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "view the ai brrain status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "view the ccu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "view the ciu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "view the cu information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "view the cup information": {
+    "intent": "cpu-info",
+    "payload": {}
+  },
+  "view the dibk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "view the diisk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "view the disk uage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "view the disk usaeg": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "view the disk usge": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "view the disk usrge": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "view the ditk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "view the dsk usage": {
+    "intent": "disk-info",
+    "payload": {}
+  },
+  "view the netowrk information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "view the ntwork information": {
+    "intent": "network-info",
+    "payload": {}
+  },
+  "view the sqstem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "view the system iformation": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "view the systme information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "view the syttem information": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "vito on t": {
+    "intent": "open-app",
+    "payload": {
+      "app": "vito"
+    }
+  },
+  "viw the ai barin status": {
+    "intent": "brain-status",
+    "payload": {}
+  },
+  "wat is teh curent directry": {
+    "intent": "system-info",
+    "payload": {}
+  },
+  "what time is it": {
+    "intent": "system-info",
+    "payload": {
+      "cpu-info": true
+    }
+  },
+  "why they were jordana number of them": {
+    "intent": "search-web",
+    "payload": {
+      "query": "jordana number of them"
+    }
+  }
+}
